@@ -29,20 +29,6 @@ requirements:
     - pytorch >1.11
 
 tests:
-requirements:
-  host:
-    - python ${{ python_min }}.*
-    - hatchling
-    - pip
-
-  run:
-    - python >=${{ python_min }}
-    - anndata
-    - numpy >=1.20.3
-    - session-info2
-    - pytorch >1.11
-
-tests:
   - python:
       python_version:
         - ${{ python_min }}.*
